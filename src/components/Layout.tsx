@@ -29,6 +29,11 @@ export function Layout() {
             only and does not provide medical advice. Always consult a qualified
             healthcare provider before changing your diet or supplement routine.
           </p>
+          <p className="mt-2">
+            <a href="/privacy.html" className="underline hover:text-slate-700">Privacy Policy &amp; Terms of Use</a>
+            {' '}·{' '}
+            <span>&copy; 2026 Riley Nguyen</span>
+          </p>
         </footer>
       </div>
     </GameProvider>
